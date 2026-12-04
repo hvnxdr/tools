@@ -1,3 +1,6 @@
 # Rakazo's .env holds generated high-entropy secrets - never commit it.
 # (Other tools keep low-stakes dev passwords inline in their compose files.)
 rakazo/.env
+
+# Postgres was compromised through a public port with a weak password: its password lives here now.
+postgres/.env

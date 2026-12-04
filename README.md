@@ -36,9 +36,11 @@ Available tools:
 | `mariadb`     | mariadb:12.3  | 3306 | root/password, mariadb/password, db `app` |
 | `mysql`       | mysql:8.4     | 3306 | root/password, mysql/password, db `app` |
 | `mysql-legacy`| mysql:8.0     | 3307 | root/password, mysql/password, db `app` |
-| `postgres`    | postgres:17   | 5432 | postgres/password, db `app`        |
+| `postgres`    | postgres:17   | 5432 | user `postgres`, password in `postgres/.env` (git-ignored, required), db `app` |
 | `redis`       | redis:8.10-alpine | 6379 | password `password`, database `0` |
 | `rakazo`      | ghcr.io/elie222/rakazo/app:edge | 3100, 5173 (127.0.0.1) | web UI `http://127.0.0.1:5173`; secrets in `rakazo/.env` (git-ignored, generated) |
+
+All ports bind to `127.0.0.1` only. Docker publishes ports past the host firewall, so a tool bound to every interface is reachable from the internet.
 
 ## Examples
 
