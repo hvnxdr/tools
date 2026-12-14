@@ -1,3 +1,6 @@
 # Tools keep low-stakes dev passwords inline in their compose files, except:
 # Postgres was compromised through a public port with a weak password: its password lives here now.
 postgres/.env
+
+# Which tools have auto-restart on: a per-machine choice, set with `tools autorestart`.
+.autorestart
