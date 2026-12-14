@@ -125,6 +125,7 @@ Commands:
   reload  <tool>...              Restart one or more tools
   autorestart on|off <tool>...   Restart tools after a crash or reboot (saved)
   ls                             List available tools
+  help                           Show this help (also -h, --help)
 
 Available tools:
 EOF
@@ -144,6 +145,10 @@ if (( $# > 0 )); then
 fi
 
 case "${ACTION}" in
+    -h|--help|help)
+        usage
+        exit 0
+        ;;
     ls)
         list_tools
         exit 0

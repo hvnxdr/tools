@@ -21,6 +21,7 @@ Commands:
   reload  <tool>...              Restart one or more tools
   autorestart on|off <tool>...   Restart tools after a crash or reboot (saved)
   ls                             List available tools
+  help                           Show this help (also -h, --help)
 
 Available tools:
   mariadb
